@@ -13,6 +13,7 @@ int main(){
     std::map<DJI::OSDK::Telemetry::TopicName, int> topics;
     bc.topics = topics; 
     
+    // Init
     djiManager_ = dal::DAL::create(bc);
 
     // Get Mode
@@ -30,6 +31,9 @@ int main(){
 
     // Land
     djiManager_->control()->land();
+
+    // Close
+    dal::DAL::close();
 
     return 0;
 
