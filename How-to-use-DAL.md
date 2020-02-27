@@ -36,7 +36,6 @@ int main(){
     dal::DAL::close();
 
     return 0;
-
 }
 
 ```
