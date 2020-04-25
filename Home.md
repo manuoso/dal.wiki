@@ -3,7 +3,9 @@
 ## Notices
 
 This library is tested running on the DJI onboard SDK 3.9 version.
-Only A3 implementation is done. M100, M210 and M600 implementation are not done
+Only A3 implementation is done. M100, M210 and M600 implementation are not done.
+
+The Python part has been tested using Anaconda virtual environment with Python 3.7
 
 ## Dependencies
 
@@ -20,6 +22,17 @@ Only A3 implementation is done. M100, M210 and M600 implementation are not done
 ```
 
 * [Eigen](http://eigen.tuxfamily.org/index.php?title=Main_Page) - Eigen is a C++ template library for linear algebra: matrices, vectors, numerical solvers, and related algorithms.
+
+* [pidpp](https://github.com/Bardo91/pidpp) - PID++: Cross-platform c++ compatible PID implementation.
+
+```
+   git clone https://github.com/Bardo91/pidpp
+   cd pidpp
+   mkdir build && cd build
+   cmake ..
+   make
+   sudo make install
+```
 
 ## Documentation
 
