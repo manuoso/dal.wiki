@@ -39,3 +39,31 @@ int main(){
 }
 
 ```
+## How to use DAL [python]
+
+```
+import dalpy
+if __name__ == "__main__":
+   # Init
+   dji = dalpy.PAL(id, key, port, log)
+   
+   # Get Status
+   status = dji.telStatus()    
+
+   # Take off
+   dji.takeoff()
+    
+   # Added velocity in axis Z
+   dji.velocity(0.0, 0.0, 1.0, 0.0)
+    
+   # Stop
+   dji.emergencyBrake()
+
+   # Land
+   dji.land()
+
+   # Close
+   del dji
+
+
+```
